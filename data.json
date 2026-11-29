@@ -2325,6 +2325,17 @@
       "workDetails": "북서 활동",
       "companion": "북서지부장",
       "note": ""
+    },
+    {
+      "id": "rec-20261130-bonbu-ldj",
+      "date": "2026-11-30",
+      "branch": "본부",
+      "position": "서부지부장",
+      "requester": "이동준",
+      "substitute": "김웅수",
+      "workDetails": "서부지부 · 현장 활동 및 무인현장 확인",
+      "companion": "",
+      "note": "원문 분류: 서부지부"
     }
   ]
 }
