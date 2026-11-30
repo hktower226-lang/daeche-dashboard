@@ -2349,6 +2349,17 @@
       "note": ""
     },
     {
+      "id": "rec-20261130-bonjo-pmc",
+      "date": "2026-11-30",
+      "branch": "본조",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "안병기",
+      "workDetails": "한·민 미팅",
+      "companion": "",
+      "note": "대체조합원 서울본부 소속"
+    },
+    {
       "id": "rec-20261130-bonbu-ldj",
       "date": "2026-11-30",
       "branch": "본부",
@@ -2358,6 +2369,50 @@
       "workDetails": "서부지부 · 현장 활동 및 무인현장 확인",
       "companion": "",
       "note": "원문 분류: 서부지부"
+    },
+    {
+      "id": "rec-20261202-bonbu-kjs",
+      "date": "2026-12-02",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "김정섭",
+      "substitute": "김승섭",
+      "workDetails": "북서지부 · 더원 H&C 미팅, 갈현동 GSC&M 미팅 및 소형 현장활동",
+      "companion": "홍대훈 조직차장",
+      "note": "원문 분류: 북서지부"
+    },
+    {
+      "id": "rec-20261202-bonbu-pss",
+      "date": "2026-12-02",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "박승환",
+      "substitute": "김웅수",
+      "workDetails": "BMK 방문",
+      "companion": "박문철 본부장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261203-bonbu-kjs",
+      "date": "2026-12-03",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "김정섭",
+      "substitute": "김승섭",
+      "workDetails": "북서지부 · 남산공영 미팅",
+      "companion": "박승환 조직부장",
+      "note": "원문 분류: 북서지부"
+    },
+    {
+      "id": "rec-20261203-bonbu-pss",
+      "date": "2026-12-03",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "박승환",
+      "substitute": "김웅수",
+      "workDetails": "남산공영 미팅 요청",
+      "companion": "북서지부장",
+      "note": ""
     }
   ]
 }
