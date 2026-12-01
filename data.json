@@ -2371,6 +2371,17 @@
       "note": "원문 분류: 서부지부"
     },
     {
+      "id": "rec-20261201-bonjo-pmc",
+      "date": "2026-12-01",
+      "branch": "본조",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "안병기",
+      "workDetails": "본조업무",
+      "companion": "",
+      "note": "대체조합원 서울본부 소속; 원문: 대체요청"
+    },
+    {
       "id": "rec-20261201-bonbu-cyh",
       "date": "2026-12-01",
       "branch": "본부",
