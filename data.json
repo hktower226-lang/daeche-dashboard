@@ -2404,6 +2404,17 @@
       "note": "원문 분류: 북서지부"
     },
     {
+      "id": "rec-20261202-bonbu-pmc",
+      "date": "2026-12-02",
+      "branch": "본부",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "안병기",
+      "workDetails": "BMK",
+      "companion": "박승환",
+      "note": "대체조합원 서울본부 소속"
+    },
+    {
       "id": "rec-20261202-bonbu-pss",
       "date": "2026-12-02",
       "branch": "본부",
@@ -2412,6 +2423,17 @@
       "substitute": "김웅수",
       "workDetails": "BMK 방문",
       "companion": "박문철 본부장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261202-bonbu-hdh",
+      "date": "2026-12-02",
+      "branch": "본부",
+      "position": "조직차장",
+      "requester": "홍대훈",
+      "substitute": "윤소담",
+      "workDetails": "북서 활동(더원H&C 미팅)",
+      "companion": "북서지부장",
       "note": ""
     },
     {
@@ -2434,6 +2456,17 @@
       "substitute": "김웅수",
       "workDetails": "남산공영 미팅 요청",
       "companion": "북서지부장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261203-bonbu-hdh",
+      "date": "2026-12-03",
+      "branch": "본부",
+      "position": "조직차장",
+      "requester": "홍대훈",
+      "substitute": "윤소담",
+      "workDetails": "소형 교섭",
+      "companion": "",
       "note": ""
     }
   ]
