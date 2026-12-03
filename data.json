@@ -2468,6 +2468,28 @@
       "workDetails": "소형 교섭",
       "companion": "",
       "note": ""
+    },
+    {
+      "id": "rec-20261204-bonbu-mmg",
+      "date": "2026-12-04",
+      "branch": "본부",
+      "position": "부본부장",
+      "requester": "문민곤",
+      "substitute": "노민철",
+      "workDetails": "사무 파일철, 회계장부 정리, 각종 회의·교육 준비, 본부 컴퓨터 세팅, 기타 사무·회계 잡일 등",
+      "companion": "",
+      "note": ""
+    },
+    {
+      "id": "rec-20261204-bonbu-hsh",
+      "date": "2026-12-04",
+      "branch": "본부",
+      "position": "사무차장",
+      "requester": "한세환",
+      "substitute": "김안섭",
+      "workDetails": "신우 교섭",
+      "companion": "남성우 부본부장",
+      "note": ""
     }
   ]
 }
