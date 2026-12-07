@@ -2490,6 +2490,17 @@
       "workDetails": "신우 교섭",
       "companion": "남성우 부본부장",
       "note": ""
+    },
+    {
+      "id": "rec-20261207-bonbu-pmc",
+      "date": "2026-12-07",
+      "branch": "본부",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "이승현",
+      "workDetails": "본부업무",
+      "companion": "",
+      "note": "대체조합원 서울본부 소속; 연락처 010-9482-0616"
     }
   ]
 }
