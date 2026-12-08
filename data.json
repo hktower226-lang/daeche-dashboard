@@ -2501,6 +2501,61 @@
       "workDetails": "본부업무",
       "companion": "",
       "note": "대체조합원 서울본부 소속"
+    },
+    {
+      "id": "rec-20261208-bonbu-mmg",
+      "date": "2026-12-08",
+      "branch": "본부",
+      "position": "부본부장",
+      "requester": "문민곤",
+      "substitute": "노민철",
+      "workDetails": "회의록 작성, 예결산 준비, 분당 사고 건 법률자문, 규약 총집 준비, 설문 준비, 각종 대회 준비, 기타 서류 정리 등",
+      "companion": "",
+      "note": ""
+    },
+    {
+      "id": "rec-20261208-bonbu-pmc",
+      "date": "2026-12-08",
+      "branch": "본부",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "이승현",
+      "workDetails": "한불교섭",
+      "companion": "박승환",
+      "note": "대체조합원 서울본부 소속"
+    },
+    {
+      "id": "rec-20261208-bonbu-pss",
+      "date": "2026-12-08",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "박승환",
+      "substitute": "이경재",
+      "workDetails": "한불교섭, 유건설 대표",
+      "companion": "박문철 본부장",
+      "note": "12월 8~9일 통합 보고; 날짜별 업무 구분 미기재"
+    },
+    {
+      "id": "rec-20261208-bonbu-jsi",
+      "date": "2026-12-08",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "정승일",
+      "substitute": "임재명",
+      "workDetails": "동부지부 · 양평 관내 현장방문",
+      "companion": "",
+      "note": "원문 분류: 동부지부"
+    },
+    {
+      "id": "rec-20261209-bonbu-pss",
+      "date": "2026-12-09",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "박승환",
+      "substitute": "이경재",
+      "workDetails": "한불교섭, 유건설 대표",
+      "companion": "박문철 본부장",
+      "note": "12월 8~9일 통합 보고; 날짜별 업무 구분 미기재"
     }
   ]
 }
