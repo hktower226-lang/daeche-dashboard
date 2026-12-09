@@ -2547,6 +2547,39 @@
       "note": "원문 분류: 동부지부"
     },
     {
+      "id": "rec-20261209-bonbu-kjs",
+      "date": "2026-12-09",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "김정섭",
+      "substitute": "김승섭",
+      "workDetails": "북서지부 · 더원H&C, 고천교회 미팅",
+      "companion": "홍대훈 조직차장",
+      "note": "원문 분류: 북서지부"
+    },
+    {
+      "id": "rec-20261209-bonbu-mmg",
+      "date": "2026-12-09",
+      "branch": "본부",
+      "position": "부본부장",
+      "requester": "문민곤",
+      "substitute": "노민철",
+      "workDetails": "분당 사고 건 법률자문, 규약 총집 준비, 설문 준비, 각종 대회 준비, 기타 서류 정리, 근재보험, 노동조합보험 등",
+      "companion": "",
+      "note": "원문: 노도조합보험"
+    },
+    {
+      "id": "rec-20261209-bonbu-pmc",
+      "date": "2026-12-09",
+      "branch": "본부",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "이승현",
+      "workDetails": "유건걸",
+      "companion": "박승환",
+      "note": "대체조합원 서울본부 소속; 업무내용은 원문 표기 그대로 입력(유건걸)"
+    },
+    {
       "id": "rec-20261209-bonbu-pss",
       "date": "2026-12-09",
       "branch": "본부",
@@ -2556,6 +2589,28 @@
       "workDetails": "한불교섭, 유건설 대표",
       "companion": "박문철 본부장",
       "note": "12월 8~9일 통합 보고; 날짜별 업무 구분 미기재"
+    },
+    {
+      "id": "rec-20261209-bonbu-hdh",
+      "date": "2026-12-09",
+      "branch": "본부",
+      "position": "조직차장",
+      "requester": "홍대훈",
+      "substitute": "윤소담",
+      "workDetails": "소형 활동 및 미팅",
+      "companion": "북서지부장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261210-bonbu-hcy",
+      "date": "2026-12-10",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "황창연",
+      "substitute": "신우개발 직영 기사",
+      "workDetails": "남서지부 · 남서 관내 현장활동 인수인계 및 서영플러스 교섭 등",
+      "companion": "남서 신임 지부장, 김철",
+      "note": "원문: 남서 대체 보고; 대체기사 개인 성명 미기재"
     }
   ]
 }
