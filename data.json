@@ -2602,6 +2602,61 @@
       "note": ""
     },
     {
+      "id": "rec-20261210-bonbu-kjs",
+      "date": "2026-12-10",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "김정섭",
+      "substitute": "김승섭",
+      "workDetails": "북서지부 · 정은종합건설, 고천교회 미팅 및 소형 현장 확인",
+      "companion": "홍대훈 조직차장",
+      "note": "원문 분류: 북서지부"
+    },
+    {
+      "id": "rec-20261210-bonbu-kc",
+      "date": "2026-12-10",
+      "branch": "본부",
+      "position": "2027년 신임지부장",
+      "requester": "김철",
+      "substitute": "어선현",
+      "workDetails": "남서지부 · 남서 관내 현장활동 인수인계 및 서영플러스 교섭 등",
+      "companion": "남서지부장",
+      "note": "원문 직위: 27년 (신임지부장)"
+    },
+    {
+      "id": "rec-20261210-bonbu-mmg",
+      "date": "2026-12-10",
+      "branch": "본부",
+      "position": "부본부장",
+      "requester": "문민곤",
+      "substitute": "노민철",
+      "workDetails": "규약 총집 준비, 설문 준비, 각종 대회 준비, 각 대시보드 현황 점검, 기타 서류 정리 등",
+      "companion": "",
+      "note": ""
+    },
+    {
+      "id": "rec-20261210-bonjo-pmc",
+      "date": "2026-12-10",
+      "branch": "본조",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "이승현",
+      "workDetails": "수도권본부",
+      "companion": "",
+      "note": ""
+    },
+    {
+      "id": "rec-20261210-bonbu-hdh",
+      "date": "2026-12-10",
+      "branch": "본부",
+      "position": "조직차장",
+      "requester": "홍대훈",
+      "substitute": "윤소담",
+      "workDetails": "소형현장 방문 및 미팅",
+      "companion": "북서지부장",
+      "note": ""
+    },
+    {
       "id": "rec-20261210-bonbu-hcy",
       "date": "2026-12-10",
       "branch": "본부",
@@ -2611,6 +2666,94 @@
       "workDetails": "남서지부 · 남서 관내 현장활동 인수인계 및 서영플러스 교섭 등",
       "companion": "남서 신임 지부장, 김철",
       "note": "원문: 남서 대체 보고; 대체기사 개인 성명 미기재"
+    },
+    {
+      "id": "rec-20261211-bonbu-mmg",
+      "date": "2026-12-11",
+      "branch": "본부",
+      "position": "부본부장",
+      "requester": "문민곤",
+      "substitute": "노민철",
+      "workDetails": "규약 총집 준비, 각 대시보드 현황 점검, 기타 비품 정리 등",
+      "companion": "",
+      "note": ""
+    },
+    {
+      "id": "rec-20261211-bonjo-pmc",
+      "date": "2026-12-11",
+      "branch": "본조",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "이승현",
+      "workDetails": "중집",
+      "companion": "",
+      "note": "12월 11~12일 통합 보고; 일자별 업무 구분 없음"
+    },
+    {
+      "id": "rec-20261212-bonjo-pmc",
+      "date": "2026-12-12",
+      "branch": "본조",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "이승현",
+      "workDetails": "중집",
+      "companion": "",
+      "note": "12월 11~12일 통합 보고; 일자별 업무 구분 없음"
+    },
+    {
+      "id": "rec-20261214-bonbu-kjs",
+      "date": "2026-12-14",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "김정섭",
+      "substitute": "김승섭",
+      "workDetails": "북서지부 · 고천교회, 초평중학교, 이강건설 미팅 및 소형활동",
+      "companion": "홍대훈 조직차장",
+      "note": "원문 분류: 북서지부"
+    },
+    {
+      "id": "rec-20261214-bonbu-pss",
+      "date": "2026-12-14",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "박승환",
+      "substitute": "김안섭",
+      "workDetails": "오투 미팅",
+      "companion": "이우성 조직부장, 문진기 선출지부장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261214-bonbu-ldj",
+      "date": "2026-12-14",
+      "branch": "본부",
+      "position": "서부지부장",
+      "requester": "이동준",
+      "substitute": "김웅수",
+      "workDetails": "서부지부 · 현장 활동",
+      "companion": "",
+      "note": "원문 분류: 서부지부"
+    },
+    {
+      "id": "rec-20261214-bonbu-hdh",
+      "date": "2026-12-14",
+      "branch": "본부",
+      "position": "조직차장",
+      "requester": "홍대훈",
+      "substitute": "윤소담",
+      "workDetails": "북서 활동 및 미팅",
+      "companion": "북서지부장, 문주식 조직차장, 엄기우 조직차장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261215-bonbu-pss",
+      "date": "2026-12-15",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "박승환",
+      "substitute": "김안섭",
+      "workDetails": "리현건설 대표 미팅",
+      "companion": "본인",
+      "note": "업무동반 원문: 15일 본인"
     }
   ]
 }
