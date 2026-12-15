@@ -2754,6 +2754,127 @@
       "workDetails": "리현건설 대표 미팅",
       "companion": "본인",
       "note": "업무동반 원문: 15일 본인"
+    },
+    {
+      "id": "rec-20261216-bonbu-pmc",
+      "date": "2026-12-16",
+      "branch": "본부",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "안병기",
+      "workDetails": "썬타워",
+      "companion": "박승환",
+      "note": "대체조합원 서울본부 소속"
+    },
+    {
+      "id": "rec-20261216-bonbu-pss",
+      "date": "2026-12-16",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "박승환",
+      "substitute": "이일권",
+      "workDetails": "코오롱 집회 및 썬타워 미팅",
+      "companion": "본부장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261216-bonbu-lws",
+      "date": "2026-12-16",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "이우성",
+      "substitute": "강성두",
+      "workDetails": "야후건기 미팅",
+      "companion": "임지병 지부장, 이우진 지부장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261216-bonbu-lwj",
+      "date": "2026-12-16",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "이우진",
+      "substitute": "김응수",
+      "workDetails": "용인지부 · 야후 교섭 및 관내 현장 인수인계 활동",
+      "companion": "이우성, 장준민, 임지병",
+      "note": "원문 분류: 용인지부; 16·18일 김응수, 17일 김태준"
+    },
+    {
+      "id": "rec-20261216-bonbu-ljb",
+      "date": "2026-12-16",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "임지병",
+      "substitute": "장수안",
+      "workDetails": "중부지부 · 야후건기 미팅",
+      "companion": "이우성 조직부장, 이우진 용인지부장",
+      "note": "원문 분류: 중부지부"
+    },
+    {
+      "id": "rec-20261216-bonbu-jjm",
+      "date": "2026-12-16",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "장준민",
+      "substitute": "김안섭",
+      "workDetails": "용인지부 · 야후 교섭 및 관내 현장 인수인계 활동",
+      "companion": "이우진",
+      "note": "원문 분류: 용인지부"
+    },
+    {
+      "id": "rec-20261217-bonbu-pss",
+      "date": "2026-12-17",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "박승환",
+      "substitute": "이일권",
+      "workDetails": "국영타워 미팅",
+      "companion": "북부지부장, 남서지부장",
+      "note": "원문 업무동반: 북부, 남서 지부장"
+    },
+    {
+      "id": "rec-20261217-bonbu-lwj",
+      "date": "2026-12-17",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "이우진",
+      "substitute": "김태준",
+      "workDetails": "용인지부 · 야후 교섭 및 관내 현장 인수인계 활동",
+      "companion": "이우성, 장준민, 임지병",
+      "note": "원문 분류: 용인지부; 16·18일 김응수, 17일 김태준"
+    },
+    {
+      "id": "rec-20261217-bonbu-jjm",
+      "date": "2026-12-17",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "장준민",
+      "substitute": "김안섭",
+      "workDetails": "용인지부 · 야후 교섭 및 관내 현장 인수인계 활동",
+      "companion": "이우진",
+      "note": "원문 분류: 용인지부"
+    },
+    {
+      "id": "rec-20261218-bonbu-lwj",
+      "date": "2026-12-18",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "이우진",
+      "substitute": "김응수",
+      "workDetails": "용인지부 · 야후 교섭 및 관내 현장 인수인계 활동",
+      "companion": "이우성, 장준민, 임지병",
+      "note": "원문 분류: 용인지부; 16·18일 김응수, 17일 김태준"
+    },
+    {
+      "id": "rec-20261218-bonbu-jjm",
+      "date": "2026-12-18",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "장준민",
+      "substitute": "김안섭",
+      "workDetails": "용인지부 · 야후 교섭 및 관내 현장 인수인계 활동",
+      "companion": "이우진",
+      "note": "원문 분류: 용인지부"
     }
   ]
 }
