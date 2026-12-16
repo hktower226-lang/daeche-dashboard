@@ -2822,6 +2822,17 @@
       "note": "원문 분류: 용인지부"
     },
     {
+      "id": "rec-20261217-bonbu-kc",
+      "date": "2026-12-17",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "김철",
+      "substitute": "최영식",
+      "workDetails": "남서지부 · 국영타워 미팅 이후 관내 현장활동",
+      "companion": "박승환 조직부장, 최양호 북부지부장",
+      "note": "원문 분류: 남서지부"
+    },
+    {
       "id": "rec-20261217-bonbu-pss",
       "date": "2026-12-17",
       "branch": "본부",
@@ -2853,6 +2864,17 @@
       "workDetails": "용인지부 · 야후 교섭 및 관내 현장 인수인계 활동",
       "companion": "이우진",
       "note": "원문 분류: 용인지부"
+    },
+    {
+      "id": "rec-20261217-bonbu-cyh",
+      "date": "2026-12-17",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "최양호",
+      "substitute": "장필진",
+      "workDetails": "국영 미팅",
+      "companion": "이우성, 박승환, 김철",
+      "note": ""
     },
     {
       "id": "rec-20261218-bonbu-lwj",
