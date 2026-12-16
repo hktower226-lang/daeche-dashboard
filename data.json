@@ -2844,6 +2844,17 @@
       "note": "원문 업무동반: 북부, 남서 지부장"
     },
     {
+      "id": "rec-20261217-bonbu-ldj",
+      "date": "2026-12-17",
+      "branch": "본부",
+      "position": "서부지부장",
+      "requester": "이동준",
+      "substitute": "이명관",
+      "workDetails": "서부지부 · 저단가 입찰 반대 집회",
+      "companion": "임한종, 정민섭",
+      "note": "원문 분류: 서부지부; 12월 17~18일 각각 대체"
+    },
+    {
       "id": "rec-20261217-bonbu-lwj",
       "date": "2026-12-17",
       "branch": "본부",
@@ -2875,6 +2886,17 @@
       "workDetails": "국영 미팅",
       "companion": "이우성, 박승환, 김철",
       "note": ""
+    },
+    {
+      "id": "rec-20261218-bonbu-ldj",
+      "date": "2026-12-18",
+      "branch": "본부",
+      "position": "서부지부장",
+      "requester": "이동준",
+      "substitute": "이명관",
+      "workDetails": "서부지부 · 저단가 입찰 반대 집회",
+      "companion": "임한종, 정민섭",
+      "note": "원문 분류: 서부지부; 12월 17~18일 각각 대체"
     },
     {
       "id": "rec-20261218-bonbu-lwj",
