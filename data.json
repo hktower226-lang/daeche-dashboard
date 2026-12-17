@@ -2833,6 +2833,17 @@
       "note": "원문 분류: 남서지부"
     },
     {
+      "id": "rec-20261217-bonjo-pmc",
+      "date": "2026-12-17",
+      "branch": "본조",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "안병기",
+      "workDetails": "중집",
+      "companion": "",
+      "note": ""
+    },
+    {
       "id": "rec-20261217-bonbu-pss",
       "date": "2026-12-17",
       "branch": "본부",
@@ -2853,6 +2864,17 @@
       "workDetails": "서부지부 · 저단가 입찰 반대 집회",
       "companion": "임한종, 정민섭",
       "note": "원문 분류: 서부지부; 12월 17~18일 각각 대체"
+    },
+    {
+      "id": "rec-20261217-bonbu-lws",
+      "date": "2026-12-17",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "이우성",
+      "substitute": "강성두",
+      "workDetails": "국영 미팅",
+      "companion": "박승환 조직부장, 최양호 지부장, 김철 지부장",
+      "note": ""
     },
     {
       "id": "rec-20261217-bonbu-lwj",
