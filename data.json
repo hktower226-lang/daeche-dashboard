@@ -2963,6 +2963,17 @@
       "workDetails": "용인지부 · 야후 교섭 및 관내 현장 인수인계 활동",
       "companion": "이우진",
       "note": "원문 분류: 용인지부; 12월 16일 정정 보고에 따라 대체기사 변경 (기존 김안섭)"
+    },
+    {
+      "id": "rec-20261221-bonbu-pss",
+      "date": "2026-12-21",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "박승환",
+      "substitute": "이일권",
+      "workDetails": "TJ서비스 미팅",
+      "companion": "박문철 본부장",
+      "note": ""
     }
   ]
 }
