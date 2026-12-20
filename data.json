@@ -2965,6 +2965,17 @@
       "note": "원문 분류: 용인지부; 12월 16일 정정 보고에 따라 대체기사 변경 (기존 김안섭)"
     },
     {
+      "id": "rec-20261221-bonbu-pmc",
+      "date": "2026-12-21",
+      "branch": "본부",
+      "position": "본부장",
+      "requester": "박문철",
+      "substitute": "이승현",
+      "workDetails": "TJ서비스 교섭",
+      "companion": "박승환",
+      "note": "대체조합원 서울본부 소속"
+    },
+    {
       "id": "rec-20261221-bonbu-pss",
       "date": "2026-12-21",
       "branch": "본부",
