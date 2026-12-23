@@ -2987,6 +2987,17 @@
       "note": ""
     },
     {
+      "id": "rec-20261222-bonbu-kjs",
+      "date": "2026-12-22",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "김정섭",
+      "substitute": "김승섭",
+      "workDetails": "북서지부 · 소형 및 대형 미팅 및 현장활동",
+      "companion": "홍대훈 조직차장",
+      "note": "원문 분류: 북서지부"
+    },
+    {
       "id": "rec-20261222-bonbu-pss",
       "date": "2026-12-22",
       "branch": "본부",
@@ -3007,6 +3018,72 @@
       "workDetails": "JS글로벌 민노 공동투쟁 노안활동 건",
       "companion": "정윤기 차장",
       "note": ""
+    },
+    {
+      "id": "rec-20261222-bonbu-jyk",
+      "date": "2026-12-22",
+      "branch": "본부",
+      "position": "조직차장",
+      "requester": "정윤기",
+      "substitute": "노민철",
+      "workDetails": "노안활동",
+      "companion": "우경원 부장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261222-bonbu-hdh",
+      "date": "2026-12-22",
+      "branch": "본부",
+      "position": "조직차장",
+      "requester": "홍대훈",
+      "substitute": "윤소담",
+      "workDetails": "북서 활동 및 미팅",
+      "companion": "북서지부장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261224-bonbu-nsw",
+      "date": "2026-12-24",
+      "branch": "본부",
+      "position": "부본부장",
+      "requester": "남성우",
+      "substitute": "오정환",
+      "workDetails": "도평건기 미팅",
+      "companion": "이우성, 장준민",
+      "note": ""
+    },
+    {
+      "id": "rec-20261224-bonbu-lws",
+      "date": "2026-12-24",
+      "branch": "본부",
+      "position": "조직부장",
+      "requester": "이우성",
+      "substitute": "강성두",
+      "workDetails": "도평건기 미팅",
+      "companion": "남성우 부본부장, 장준민 지부장",
+      "note": ""
+    },
+    {
+      "id": "rec-20261224-bonbu-ljb",
+      "date": "2026-12-24",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "임지병",
+      "substitute": "장수안",
+      "workDetails": "중부지부 · 관내 현장파악",
+      "companion": "이현식 기사",
+      "note": "원문 분류: 경기본부; 중부지부 대체보고"
+    },
+    {
+      "id": "rec-20261224-bonbu-jjm",
+      "date": "2026-12-24",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "장준민",
+      "substitute": "이성열",
+      "workDetails": "용인지부 · 도평건기 미팅, 관내 현장활동",
+      "companion": "남성우 부본부장, 이우성 조직부장",
+      "note": "원문: 용인지부 대체보고"
     }
   ]
 }
