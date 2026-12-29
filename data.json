@@ -3095,6 +3095,72 @@
       "workDetails": "용인지부 · 도평건기 미팅, 관내 현장활동",
       "companion": "남성우 부본부장, 이우성 조직부장",
       "note": "원문: 용인지부 대체보고"
+    },
+    {
+      "id": "rec-20261229-bonbu-kjs",
+      "date": "2026-12-29",
+      "branch": "본부",
+      "position": "북서지부장",
+      "requester": "김정섭",
+      "substitute": "김승섭",
+      "workDetails": "북서지부 · 관내 현장활동",
+      "companion": "",
+      "note": ""
+    },
+    {
+      "id": "rec-20261230-bonbu-kc",
+      "date": "2026-12-30",
+      "branch": "본부",
+      "position": "남서지부장",
+      "requester": "김철",
+      "substitute": "유종우",
+      "workDetails": "남서지부 관내 현장활동",
+      "companion": "",
+      "note": ""
+    },
+    {
+      "id": "rec-20261230-bonbu-mmg",
+      "date": "2026-12-30",
+      "branch": "본부",
+      "position": "부본부장",
+      "requester": "문민곤",
+      "substitute": "노민철",
+      "workDetails": "설문조사 후속조치, 집행위원회의, 회계감사, 대의원대회, 간담회 준비 및 사측 정례교섭 등",
+      "companion": "김정섭 지부장",
+      "note": "12월 30~31일 통합 보고"
+    },
+    {
+      "id": "rec-20261230-bonbu-ljb",
+      "date": "2026-12-30",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "임지병",
+      "substitute": "장수안",
+      "workDetails": "중부지부 · 창성·개성·하이안건설 본계약서 작성, 관내 현장활동",
+      "companion": "이현식 기사",
+      "note": "원문 분류: 경기본부; 중부지부 대체보고"
+    },
+    {
+      "id": "rec-20261230-bonbu-cyh",
+      "date": "2026-12-30",
+      "branch": "본부",
+      "position": "지부장",
+      "requester": "최양호",
+      "substitute": "이민제",
+      "workDetails": "관내 현장활동",
+      "companion": "",
+      "note": ""
+    },
+    {
+      "id": "rec-20261231-bonbu-mmg",
+      "date": "2026-12-31",
+      "branch": "본부",
+      "position": "부본부장",
+      "requester": "문민곤",
+      "substitute": "노민철",
+      "workDetails": "설문조사 후속조치, 집행위원회의, 회계감사, 대의원대회, 간담회 준비 및 사측 정례교섭 등",
+      "companion": "김정섭 지부장",
+      "note": "12월 30~31일 통합 보고"
     }
   ]
 }
